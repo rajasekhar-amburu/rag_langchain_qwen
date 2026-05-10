@@ -22,6 +22,8 @@ RAG (Retrieval-Augmented Generation) is an architecture where:
 
 Instead of depending only on the model's pretrained knowledge, RAG allows the model to answer questions using custom/private data.
 
+<img width="1536" height="1024" alt="ChatGPT Image May 10, 2026, 11_18_38 AM" src="https://github.com/user-attachments/assets/f7b1b3f9-a4fc-4571-bf93-c7ab96c90f2b" />
+
 ---
 
 # Why RAG?
